@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Mac
+.DS_Store
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Large videos
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+
+# Environment variables
+.env
+
+
+
+*.pt
+*.pth
+*.onnx
